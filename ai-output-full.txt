@@ -1,0 +1,54 @@
+I grouped all 30 comments (15 per event) by theme. A few comments mention two different things, so they're counted in both themes. Those are marked with *.
+
+Intro to Generative AI Workshop (15 comments)
+
+What we should improve
+
+Theme	Count	Example comment
+Wifi, sound and projector	4*	"Wifi kept dropping so I couldn't follow along on my laptop"
+More hands-on time	3	"More time for hands-on, we only got 15 minutes to try it ourselves"
+Sharing slides and recordings	3	"Please share the slides after the session"
+Late start and slow check-in	2	"Started 30 minutes late, I had to leave before the end"
+Pace and level	2*	"Speaker spoke a bit fast in some parts"
+Other	2	"The room was too hot and a bit crowded"; "Nothing much, maybe make it longer"
+
+*"Too basic for me, I already use ChatGPT daily. Also wifi was bad" is counted under both wifi and pace/level. Three comments mention wifi by name.
+
+What they liked most (top 3)
+
+Theme	Count	Example comment
+Clear explanations of how AI works	5	"Clear explanations of tokens and context windows"
+Practical takeaways	3*	"Really practical tips I can use straight away"
+Live chatbot demo / friendly speaker (tied)	2 each*	"The live demo where the speaker built a chatbot in 10 minutes was amazing" / "The speaker was very approachable"
+
+*"The chatbot demo and the prompt templates handout" counts under both demo and practical takeaways. Other (4): beginner friendly / "Everything!", the Q&A, free snacks, meeting other students.
+
+Python for Data Science Bootcamp (15 comments)
+
+What we should improve
+
+Theme	Count	Example comment
+Setup and installation	4	"Send setup instructions in advance, I lost 20 minutes installing"
+Teaching pace and clarity	3	"Hard to follow, too much code on slides without explanation"
+Add a break	2	"A bit long, a short break in the middle would help"
+More or longer sessions	2	"Longer session or a part 2"
+Nothing to improve	2	"Nothing, it was well organised this time"
+Other	2	"Share the solutions after the session"; "Room got a bit noisy during exercises"
+
+What they liked most (top 3)
+
+Theme	Count	Example comment
+Hands-on practice (notebooks, exercises, mini project)	6*	"Hands-on notebooks we could keep and practise with"
+Mentor support	3*	"Mentors walking around to help when we got stuck"
+Good venue and on time	3	"Well organised and on time"
+
+*"Mentor support and the notebooks" counts under both hands-on and mentors. Other: real-world datasets (2, one also counted under hands-on), "Finally understood how to clean messy data", relevant to coursework, "Best event so far, learned a lot".
+
+Summary for the committee
+Both events went well overall: people liked clear explanations, hands-on practice and helpful speakers and mentors.
+Action 1 – Fix the setup before people arrive: test the wifi, mic and projector (4 of 15 GenAI comments), and send install instructions in advance (4 of 15 Python comments).
+Action 2 – Protect hands-on time with mentors in the room: 3 GenAI attendees asked for more practice time, and hands-on work (6) and mentors (3) were the Python bootcamp's most-liked parts.
+Action 3 – Share slides, solutions and recordings soon after each session: 4 comments across both events asked for this.
+Keep what worked at the Python bootcamp: starting on time and good organisation (3 mentions), compared with the GenAI workshop's late start and slow check-in (2).
+
+If you're going to share this with the committee, I can make it into a doc.
