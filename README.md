@@ -44,9 +44,6 @@ Microsoft Forms  →  Power Automate  →  Excel (OneDrive)  →  Power Query  �
 
 The time saved is measured from one timed run of each process on the same data. Manual time is likely to grow with the number of responses, while the automated process should stay about the same. I haven't measured this at larger volumes yet.
 
-## Real-world use
-
-The form has been used for **2 real AI Association events**. Real responses are kept private and are not included in this repository or in any screenshots.
 
 ## Responsible data and AI choices
 
